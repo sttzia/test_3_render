@@ -1,0 +1,61 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test/coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checker / linter caches
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Logs
+*.log
+logs/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local configuration & environment
+.env
+.env.*
+!*.example
+
+# Flask instance folder (for local configs, db, etc.)
+instance/
+instance/*.db
+instance/*.sqlite*
+
+# Optional local databases (uncomment if desired)
+# *.db
+# *.sqlite
+# *.sqlite3
+
+# Keep deployment configs tracked
+# (Do NOT ignore render.yaml)
