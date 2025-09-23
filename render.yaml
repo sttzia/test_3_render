@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: flask-demo-text
+    name: colorful-crud-flask
     env: python
     plan: free
     buildCommand: pip install -r requirements.txt
@@ -8,6 +8,14 @@ services:
     envVars:
       - key: PYTHONUNBUFFERED
         value: "true"
-      - key: DEMO_TEXT_PATH
-        value: demo.txt
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: colorful-crud-db
+          property: connectionString
     healthCheckPath: /healthz
+
+databases:
+  - name: colorful-crud-db
+    plan: free

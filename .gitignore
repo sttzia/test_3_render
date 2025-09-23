@@ -52,6 +52,11 @@ instance/
 instance/*.db
 instance/*.sqlite*
 
+# Local SQLite database files
+app.db
+*.sqlite
+*.sqlite3
+
 # Optional local databases (uncomment if desired)
 # *.db
 # *.sqlite

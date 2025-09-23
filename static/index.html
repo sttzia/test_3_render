@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Colorful CRUD</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎉 Super Bright CRUD App</h1>
+      <p>Manage items with lots of colors and buttons!</p>
+    </header>
+
+    <main>
+      <section class="create-card">
+        <h2>Create Item</h2>
+        <form id="create-form">
+          <input id="title" type="text" placeholder="Title" required />
+          <input id="description" type="text" placeholder="Description" />
+          <label class="checkbox">
+            <input id="done" type="checkbox" /> Mark as done
+          </label>
+          <div class="actions">
+            <button type="submit" class="btn btn-primary">Add Item</button>
+            <button type="reset" class="btn btn-secondary">Reset</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="list-card">
+        <h2>Items</h2>
+        <div class="toolbar">
+          <button id="refresh" class="btn btn-accent">Refresh 🔄</button>
+          <button id="seed" class="btn btn-warning">Seed Demo Data 🌱</button>
+          <button id="clear" class="btn btn-danger">Delete All ❌</button>
+        </div>
+        <ul id="items"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <a class="link" href="/healthz" target="_blank">Health Check</a>
+    </footer>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
